@@ -1,0 +1,27 @@
+# Privacy and Scope
+
+## Governing principle
+
+This public repository favors privacy over completeness. It is a conceptual software artifact, not a data release and not an end-to-end reproduction package.
+
+## Safe public content
+
+- Generic neural-network modules using anonymous node types and configurable feature widths.
+- Random synthetic tensors and toy graph relations.
+- Tests that validate shapes, finite outputs, non-negative forecasts, and repository hygiene.
+- High-level descriptions of the modeling stages and research limitations.
+
+## Content withheld from GitHub
+
+- Real records or derived row-level data at any spatial or population level.
+- Private feature names, encodings, schemas, mappings, and preprocessing contracts.
+- Exact data paths, cluster allocation information, and operational scripts.
+- Fine-grained predictions, subgroup summaries, spatial outputs, and metric tables derived from restricted data.
+- Trained parameters, embeddings, checkpoints, caches, and logs.
+- The thesis PDF and unpublished follow-up experiments.
+
+## Interpretation
+
+The synthetic implementation demonstrates software composition only. Its random outputs have no scientific, epidemiological, or clinical meaning. It cannot be used to infer the study population, reproduce thesis results, or evaluate any real group.
+
+Any real-data adaptation requires a separate data-governance review, ethical approval where applicable, disclosure control, and independent technical validation.
