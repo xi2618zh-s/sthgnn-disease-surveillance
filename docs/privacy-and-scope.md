@@ -18,7 +18,7 @@ This public repository favors privacy over completeness. It is a conceptual soft
 - Exact data paths, cluster allocation information, and operational scripts.
 - Fine-grained predictions, subgroup summaries, spatial outputs, and metric tables derived from restricted data.
 - Trained parameters, embeddings, checkpoints, caches, and logs.
-- The thesis PDF and unpublished follow-up experiments.
+- The thesis PDF itself and unpublished follow-up experiments. The thesis is published open access on [LUP Student Papers](https://lup.lub.lu.se/student-papers/search/publication/9252377); the README reproduces only its architecture and workflow figure (Figure 3.1), which contains no study outputs.
 
 ## Interpretation
 

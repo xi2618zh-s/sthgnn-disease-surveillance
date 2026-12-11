@@ -13,3 +13,14 @@ keywords:
   - spatiotemporal forecasting
   - privacy-preserving research software
   - explainable AI
+preferred-citation:
+  type: thesis
+  title: "Heterogeneous explainable spatiotemporal graph neural networks for disease outbreak surveillance using individual and aggregated-level data"
+  authors:
+    - family-names: Zhang
+      given-names: Xiaoyu
+  institution:
+    name: "Lund University, Department of Earth and Environmental Sciences"
+  year: 2026
+  thesis-type: "MSc thesis"
+  url: "https://lup.lub.lu.se/student-papers/record/9252377"
