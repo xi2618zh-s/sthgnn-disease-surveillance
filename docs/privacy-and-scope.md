@@ -16,9 +16,9 @@ This public repository favors privacy over completeness. It is a conceptual soft
 - Real records or derived row-level data at any spatial or population level.
 - Private feature names, encodings, schemas, mappings, and preprocessing contracts.
 - Exact data paths, cluster allocation information, and operational scripts.
-- Fine-grained predictions, subgroup summaries, spatial outputs, and metric tables derived from restricted data.
+- Fine-grained predictions, subgroup summaries, spatial outputs, and metric tables derived from restricted data (beyond the two published national-level thesis figures noted below).
 - Trained parameters, embeddings, checkpoints, caches, and logs.
-- The thesis PDF itself and unpublished follow-up experiments. The thesis is published open access on [LUP Student Papers](https://lup.lub.lu.se/student-papers/search/publication/9252377); the README reproduces only its architecture and workflow figure (Figure 3.1), which contains no study outputs.
+- The thesis PDF itself and unpublished follow-up experiments. The thesis is published open access on [LUP Student Papers](https://lup.lub.lu.se/student-papers/search/publication/9252377); the README reproduces its architecture figure (Figure 3.1) and two national-level result figures (Figures 4.2 and 4.3) that are already public in the thesis. DeSO-level maps, subgroup results and metric tables remain excluded.
 
 ## Interpretation
 

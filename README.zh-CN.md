@@ -39,6 +39,18 @@
 
 </details>
 
+## 结果（来自论文）
+
+以下图片引自[已发表的论文](https://lup.lub.lu.se/student-papers/search/publication/9252377)，只包含全国总量和按随机种子汇总的结果，本仓库不包含任何 DeSO 级或分组输出。
+
+**全国预测。** 2020 年全国每日住院记录的观测值与 3、7、14、21 天步长的预测值，对比 STHGNN 与 LSTM、STGCN、Graph WaveNet 基线（论文图 4.2）。预测为所有 DeSO 之和，测试期为 11–12 月。
+
+![全国每日 COVID-19 住院：观测值与 STHGNN 及基线在四个步长上的预测](docs/assets/national_forecast.png)
+
+**哪些输入有帮助。** 四种输入配置的每日 DeSO 级排序表现（AP lift，论文图 4.3）。相比只用 DeSO 数据，加入家庭信息的提升最明显，尤其在 14 天步长。
+
+<p align="center"><img src="docs/assets/ap_lift_inputs.png" width="85%" alt="四种输入配置在四个步长上的平均每日 AP lift"></p>
+
 ## 快速开始
 
 ```bash
@@ -60,7 +72,7 @@ python -m unittest discover -s tests -v
 | 基于随机数据的测试，包括仓库政策检查 | 基于受限数据的预处理、训练和评估流程 |
 | 隐私政策和局限性说明 | 模型权重、嵌入、预测结果、日志和结果表 |
 
-本仓库中没有任何文件来自受限数据集，示例也无法重建研究人群。研究结果只在[论文](https://lup.lub.lu.se/student-papers/search/publication/9252377)中报告。
+本仓库中没有任何文件来自受限数据集，示例也无法重建研究人群。完整结果见[论文](https://lup.lub.lu.se/student-papers/search/publication/9252377)，README 只转载了其中两张全国层面的图。
 
 <details>
 <summary><strong>局限性</strong></summary>

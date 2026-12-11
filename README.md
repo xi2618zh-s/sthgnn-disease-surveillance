@@ -39,6 +39,18 @@ Most epidemic forecasting models treat each area as a single homogeneous node, l
 
 </details>
 
+## Results (from the thesis)
+
+The figures below are reproduced from the [published thesis](https://lup.lub.lu.se/student-papers/search/publication/9252377). They show only national totals and seed-level summaries; no DeSO-level or subgroup outputs are included in this repository.
+
+**National forecasts.** Observed and predicted national daily inpatient-care episodes in 2020 at 3, 7, 14 and 21-day horizons, for STHGNN and the LSTM, STGCN and Graph WaveNet baselines (thesis Figure 4.2). Predictions are summed over all DeSO; the test period is November–December.
+
+![National daily COVID-19 hospitalisations: observed vs STHGNN and baselines at four horizons](docs/assets/national_forecast.png)
+
+**Which inputs help.** Daily DeSO-level ranking performance (AP lift) for four input configurations (thesis Figure 4.3). Adding household information gave the clearest gain over DeSO-only input, especially at 14 days.
+
+<p align="center"><img src="docs/assets/ap_lift_inputs.png" width="85%" alt="Mean daily AP lift for DeSO-only, Individual + DeSO, Household + DeSO and full STHGNN at four horizons"></p>
+
 ## Quick start
 
 ```bash
@@ -60,7 +72,7 @@ The demo prints a finite, non-negative forecast tensor with shape `[batch, areas
 | Tests on random data, including repository-policy checks | Preprocessing, training and evaluation pipelines on restricted inputs |
 | Privacy policy and limitations | Checkpoints, embeddings, predictions, logs and result tables |
 
-No file here was copied from the restricted dataset, and the example cannot reconstruct the study cohort. Results are reported only in the [thesis](https://lup.lub.lu.se/student-papers/search/publication/9252377).
+No file here was copied from the restricted dataset, and the example cannot reconstruct the study cohort. Full results are reported in the [thesis](https://lup.lub.lu.se/student-papers/search/publication/9252377); the README reproduces two of its national-level figures.
 
 ## Repository structure
 
